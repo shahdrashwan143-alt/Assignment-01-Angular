@@ -1,0 +1,54 @@
+.bg-green{
+    background-color: rgb(94, 185, 154);
+}
+
+
+ .bg-gray{
+        background-color:slategrey;
+    }
+
+.line{
+    height: 4px;
+    width: 80px;
+}
+
+.divider-custom {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 2px 0;
+    }
+
+    .divider-custom-line {
+      width: 120px;
+      height: 4px;
+      background-color: white;
+      border-radius: 2px;
+      margin: 0 5px;
+    }
+
+    .divider-custom-icon {
+      font-size: 1.5rem;
+      color: white;
+    }
+
+    .container{
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    
+
+    .icons a{
+        display: inline-block;
+        border: 1px solid white;
+        border-radius: 50%;
+        width: 45px;
+        height: 45px;
+        line-height: 45px;
+        margin: 0 8px;
+        color: white;
+        font-size: 20px;
+    }

@@ -1,0 +1,60 @@
+.divider-custom {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 2px 0;
+    }
+
+    .divider-custom-line {
+      width: 120px;
+      height: 4px;
+      background-color:black;
+      border-radius: 2px;
+      margin: 0 5px;
+    }
+
+    .divider-custom-icon {
+      font-size: 1.5rem;
+      color:black;
+    }
+
+   #formInput{
+    flex-direction: column;
+   }
+
+   .bg-green{
+    background-color: rgb(94, 185, 154);
+}
+.bg-gray{
+        background-color:slategrey;
+    }
+
+.icons a{
+        display: inline-block;
+        border: 1px solid white;
+        border-radius: 50%;
+        width: 45px;
+        height: 45px;
+        line-height: 45px;
+        margin: 0 8px;
+        color: white;
+        font-size: 20px;
+    }
+
+    
+
+    .container{
+        flex-direction: column;
+    }
+    .h-30{
+        height: 60px;
+    }
+
+    .form-control{
+      border-top: none;
+      border-right: none;
+      border-left: none;
+      border-bottom: 9pxpx;
+    }
+
+    
